@@ -8,7 +8,7 @@
 
 ## 公開ページ
 
-準備中です。（公開したら、ここにURLを貼ります）
+https://satoru-tanaka-1977.github.io/original-okuribito-roadmap/
 
 ## 作りたいもの
 
